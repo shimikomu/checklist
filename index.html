@@ -1025,6 +1025,10 @@
       // Header
       const head = document.createElement('div');
       head.className = 'board-head';
+      if (isMulti && isExpanded) {
+        head.style.cursor = 'pointer';
+        head.addEventListener('click', () => setExpandedCat(''));
+      }
 
       const titleDiv = document.createElement('div');
       titleDiv.className = 'board-title';
